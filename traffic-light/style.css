@@ -1,0 +1,133 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  box-sizing: border-box;
+  background: #f7f7f7;
+}
+
+/* Main layout container */
+.main {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Buttons */
+button {
+  display: block;
+  padding: 0.9em 1.4em;
+  width: 8em;
+  max-width: 100%;
+  font-size: 1.1em;
+  color: black;
+  text-align: center;
+  border-radius: 2em;
+  cursor: pointer;
+  border: none;
+  background: #eee;
+}
+button:focus {
+  outline: none;
+}
+button:hover{
+  background-color: chartreuse;
+}
+
+/* Control panel */
+.control-panel {
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Traffic light */
+.traffic-light {
+  margin: 0;
+  padding: 20px 18px;
+  width: 220px;
+  max-width: 40vw;
+  background-color: #333;
+  border-radius: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.bulb {
+  margin: 18px 0;
+  width: calc(min(150px, 30vw));
+  height: calc(min(150px, 30vw));
+  background-color: #111;
+  border-radius: 50%;
+  transition: background 500ms;
+  box-shadow: inset -4px -4px 10px rgba(0,0,0,0.6);
+}
+
+/* Optional helper classes (made responsive)
+   Keep these in case other parts of the project use them */
+.cont{
+  height: 8rem;
+  width: 8rem;
+  border: 10px solid black;
+  border-radius: 50%;
+  margin: 1rem auto;
+}
+.bcont{
+  height: 15rem;
+  width: 95%;
+  max-width: 25rem;
+  border-radius: 8%;
+  border: 2px solid black;
+  margin: 1rem auto;
+}
+
+h3{
+  margin-left: 0;
+  font-weight: bold;
+}
+
+p{
+  color: brown;
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: oblique;
+}
+
+/* Footer credit */
+.credit{
+  text-align: center;
+  color: #555;
+  margin-top: 18px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+/* Small screens: stack everything */
+@media (max-width: 600px) {
+  .main {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  button {
+    width: 10rem;
+    font-size: 1rem;
+  }
+  .traffic-light {
+    width: 60vw;
+  }
+  .bulb {
+    margin: 12px 0;
+  }
+}
